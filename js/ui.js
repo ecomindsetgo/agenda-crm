@@ -336,7 +336,7 @@
   // Debe reflejar la misma grilla de horarios usada en el calendario semanal
   // (HORARIO_SLOTS / HORARIO_DAYS en app.js). Si esos horarios cambian allí,
   // actualízalos también aquí para que "citas libres" sea exacto.
-  const SLOT_TIMES = ['10:00', '11:00', '12:00', '16:00', '17:00', '18:00', '19:00'];
+  const SLOT_TIMES = ['09:00', '10:00', '11:00', '12:00', '16:00', '17:00', '18:00', '19:00'];
   const AFTERNOON_EVENING_SLOTS = ['16:00', '17:00', '18:00', '19:00'];
 
   // Horarios disponibles para un día dado: domingo cerrado, sábado solo mañana.
